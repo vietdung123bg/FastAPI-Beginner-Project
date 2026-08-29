@@ -1,0 +1,2 @@
+uvicorn main:app --reload => to create todosapp.db file
+sqlite3 todosapp.db => view database

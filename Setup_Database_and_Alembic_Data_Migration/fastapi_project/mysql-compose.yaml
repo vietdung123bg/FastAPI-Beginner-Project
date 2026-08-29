@@ -1,0 +1,26 @@
+name: mysql-docker-compose
+
+services:
+  mysql-database:
+    image: "mysql:latest"
+
+    ports:
+      - "3306:3306"
+
+    environment:
+      MYSQL_ROOT_PASSWORD: admin
+      MYSQL_DATABASE: mysqldatabase
+      MYSQL_USER: app_user
+      MYSQL_PASSWORD: admin
+
+    volumes:
+      - ./mysql_data:/var/lib/mysql
+        # - mysql_data:/var/lib/mysql
+        # ./init:/docker-entrypoint-initdb.d
+
+    # healthcheck:
+    #   test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+    #   timeout: 5s
+    #   retries: 5
+# volumes:
+#   mysql_data:         

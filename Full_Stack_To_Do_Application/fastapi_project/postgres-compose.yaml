@@ -1,0 +1,21 @@
+name: postgresql-docker-compose
+
+services:
+  postgres-database: 
+    image: "postgres:latest"
+
+    ports:
+      - "5432:5432"
+
+    environment:
+      POSTGRES_USER: root
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: mydatabase
+      # ADD THIS LINE: Tells Postgres 18+ exactly where to initialize inside the mount
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      # In this example, we share the folder `db-data` in our root repository, with the default PostgreSQL data path.
+      # It means that every time the repository is modifying the data inside
+      # of `/var/lib/postgresql/`, automatically the change will appear in `db-data`.
+      # You don't need to create the `db-data` folder. Docker Compose will do it for you.
+      - ./db-data/:/var/lib/postgresql/

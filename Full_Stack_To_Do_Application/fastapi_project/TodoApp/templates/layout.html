@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', path='/css/base.css') }}" />
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', path='/css/bootstrap.css') }}" />
+    <meta charset="UTF-8">
+    <title>Todo App</title>
+</head>
+<body>
+    We want to populate the "navbar.html".
+    {% include "navbar.html" %}
+
+    We only want what's inside the body to change. So what we can do is we can use something called block content.
+    And inside block content, we're saying exactly where we want the body or the content of a different file to fill in or render it inside.
+    {% block content %}
+
+    {% endblock %}
+    <script src="{{ url_for('static', path='/js/jquery-slim.js') }}"></script>
+    <script src="{{ url_for('static', path='/js/popper.js') }}"></script>
+    <script src="{{ url_for('static', path='/js/bootstrap.js') }}"></script>
+    <script src="{{ url_for('static', path='/js/base.js') }}" defer></script>
+
+</body>
+</html>

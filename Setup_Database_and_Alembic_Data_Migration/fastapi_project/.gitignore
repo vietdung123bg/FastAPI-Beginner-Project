@@ -1,0 +1,118 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+src/venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+fastapivenv/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# PyCharm / JetBrains IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.nox/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Database & SQLite (if using local dev databases)
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+*.sock
+
+# ==========================================
+# Database Files & Runtime Data
+# ==========================================
+
+# Generic DB & Socket files
+*.db
+*.sqlite
+*.sqlite3
+*.sock
+*.pid
+*.sql
+
+# MySQL / MariaDB data directory & logs
+**/mysql_data/
+**/mysql/
+*.binlog
+binlog.*
+ibdata1
+ib_logfile*
+
+# PostgreSQL data directory
+**/pg_data/
+**/postgres_data/
+
+# Redis dumps
+*.rdb
+*.aof
+
+# MongoDB data directory
+**/db/
+**/data/db/
+
+# Local database exports or backups
+*.dump
+*.tar.gz
+/backups/
